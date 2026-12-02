@@ -298,4 +298,6 @@ terraform apply -auto-approve
 | **Bonus Features** | **+10** | `BONUS_FEATURES.md`: HPA autoscaling, Helm charts, Ingress, Trivy scanner, Automated DB backups, Slack alerts |
 | **TOTAL** | **100 + 10** | **Complete capstone submission package** |
 # Notes-devOps
-# Notes-devOps
+
+# Live Demo
+https://notes-dev-ops.vercel.app/
